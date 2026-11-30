@@ -1,7 +1,7 @@
 
 
 <p align="center">
-  <img src="assets/shubham-data-analyst-animated.svg" width="100%" alt="Shubham Gupta — Data Analyst">
+  <img src="assets/shubham-hero.svg" width="100%" alt="Shubham Gupta — Data Analyst">
 </p>
 
 I work with **SQL, Power BI, Excel and Python** to explore data, analyse business performance and turn raw information into meaningful insights.
